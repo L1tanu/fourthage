@@ -13,8 +13,8 @@ If a spell or contraption is instead an AOE, it is treated as a [[01 Combat#^40a
 - Eyesight: Targets anyone within line of sight.
 - Earshot: Targets anyone who could hear you. *(/shout)*
 ## Anchor
-- Targets (#): A selected Target that is within the listed (#)
-- AOE: The static origin of the AOE.
+- Targets (#): Either the caster, or a single selected Target.
+- AOE: The origin or center of the AOE.
 	- Sphere (#) Filled sphere with radius #.
 	- Surround (#) Hollow sphere with outer radius #. 
 	- Line (#*3) 1 x 1 x (#*3) line.
@@ -31,8 +31,8 @@ If a spell or contraption is instead an AOE, it is treated as a [[01 Combat#^40a
 - Trip (#): Before entering the # radius, the target rolls the Trigger’s Save (Always 10+Willpower vs. Willpower). If they fail, resolve the effect. If they succeed, they know that movement will cause something to happen, but not what, and can choose to rescind their movement.
 - Fuse (#): When set, this will wait a # of your turns, reducing by 1 at the end of your turn and activating when it is reduced to 0.
 ## Effect(s)
-- Push (#): Move the target away from the source by the listed #.
-- Pull (#): Move the target towards the source by the listed #.
+- Push (#): Move the target away from the Anchor by the listed #.
+- Pull (#): Move the target towards the Anchor by the listed #.
 - Terrain, Hardness (#): Creates a wall approximately two fingers wide out of a chosen material of the appropriate Hardness (#). If from a spell, this terrain crumbles rapidly upon its ending, returning to the Key or Gate after turning to a very fine dust. If not, it persists until destroyed.
 # Thaumaturgy
 A thaumaturgist reaches directly through a Gate, armed with knowledge they’ve gleaned from their glimpses of the seat of a god, and the Equivalency gained by their sacrifices, they allow the rules of one world to bleed into another.
