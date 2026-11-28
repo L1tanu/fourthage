@@ -6,7 +6,7 @@ Not everything always goes to plan, fate can always swing one way or another. Th
 - Saves (1d20 + [[00 Characters#^91b5a0|Ability]]/[[00 Characters#^50f785|Skill Score]] vs. DC) ^40aef1
 - Contests (1d20 + [[00 Characters#^91b5a0|Ability]]/[[00 Characters#^50f785|Skill Score]] vs. 1d20 + [[00 Characters#^91b5a0|Ability]]/[[00 Characters#^50f785|Skill Score]]) ^0ee214
 
-Save DCs are either determined by the GM or by taking the afflicted character’s relevant [[00 Characters#^91b5a0|Ability Score]], then adding 10 (i.e., a Strength of 4 would create a DC of 14.)
+Save DCs are either determined by the GM or calculated as 10 + the relevant [[00 Characters#^91b5a0|Ability Score]] of the character causing the effect. (i.e., a Strength of 4 would create a DC of 14.)
 # Advantage and Disadvantage
 Advantage *allows* you to reroll the affected d20 roll and take the desired roll. Disadvantage *requires* you to reroll the affected d20 roll and take the lowest result. ^5510db
 

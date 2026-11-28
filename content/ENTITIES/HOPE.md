@@ -30,9 +30,9 @@ Now there exists few depictions of what people view as Hope, but some imagery fr
 Complexity: 1 
 Favor: 5 
 Range: Paces (5) 
-Duration: Persist (1) 
+Duration: Instant 
 AP: 1 
-Effect: You choose a target within range, the next Contest or Save the target makes is a 1d2 instead of a 1d20, and modifiers (including Advantage and Disadvantage) do not apply. On a 1, you succeed. On a 2, you fail. 
+Effect: You choose a target within range, the next Contest or Save the target makes is a 1d2 instead of a 1d20, and modifiers (including Advantage and Disadvantage) do not apply. On a 1, you succeed. On a 2, you fail.
 
 **Windfall** 
 Complexity: 2 
@@ -40,7 +40,7 @@ Favor: 10
 Range: Paces (5) 
 Duration: Persist (10) 
 AP: 1 
-Effect: The next Inspiration or Push the target would use, increase the Advantage (#) by 1. 
+Effect: The next Inspiration or Push the target would use, increase the Advantage (#) by 1.
 
 **Charm** 
 Complexity: 3 
@@ -54,13 +54,13 @@ Effect: You fashion a charm, imbuing it with either well wishes or the vilest of
 - A free Inspiration, ending the effect.
 - The next Wound taken is increased a tier, ending the effect.
 
-**The Great Exchange** 
-Complexity: 4 
-Favor: 20 
-Range: Paces (10) 
-Duration: Persist (10) 
-AP: 5 
-Effect: You choose a target within range, granting it Disadvantage (1) and another target Advantage (1) on their next Contest or Save. 
+**The Great Exchange**
+Complexity: 4
+Favor: 20
+Range: Paces (10)
+Duration: Persist (5)
+AP: 4
+Effect: Choose one target. Every time the target fails the spell's Contest, they suffer Disadvantage (1) on their next Contest or Save, and you gain 1 Inspiration.
 
 **Plead** 
 Complexity: 5 

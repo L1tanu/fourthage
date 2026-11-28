@@ -1,11 +1,9 @@
 ---
 publish: true
 ---
-For targeted spells, you initiate a Willpower vs. Willpower [[01 Combat#^0ee214|Contest]] against the target. 
-
-For targeted contraptions, you initiate a Dexterity vs. Dexterity [[01 Combat#^0ee214|Contest]] against the target.
-
-If a spell or contraption is instead an AOE, it is treated as a [[01 Combat#^40aef1|Save]] rather than a [[01 Combat#^0ee214|Contest]]. Each defender within the AOE rolls Willpower (spells) or Dexterity (contraptions). When a Spell or Contraption is first cast or triggered, anyone subject to the AOE can freely make a [[01 Combat#^40aef1|Save]] against it. If they succeed, they can freely move outside the range of the AOE by the shortest path possible.
+Targeted spells and contraptions resolve as a [[01 Combat#^0ee214|Contest]] (Willpower vs. Willpower for spells, Dexterity vs. Dexterity for contraptions). AOEs are a [[01 Combat#^40aef1|Save]] instead; every defender within the area rolls Willpower (spells) or Dexterity (contraptions), however, remaining within the AOE guarantees the effects.
+- **Instant** effects initiate the [[01 Combat#^0ee214|Contest]] or [[01 Combat#^40aef1|Save]] immediately.
+- **Persist (#)** effects initiate the [[01 Combat#^0ee214|Contest]] or [[01 Combat#^40aef1|Save]] at the start of the target's turn. A defender makes a [[01 Combat#^40aef1|Save]] against a persisting AOE only the first time they are in it, and suffers no effects on a pass. After that, any defender within the AOE suffers its effects with no [[01 Combat#^40aef1|Save]].
 ## Range
 - Self: Targets the user/caster.
 - Touch: Targets adjacent.
@@ -16,7 +14,7 @@ If a spell or contraption is instead an AOE, it is treated as a [[01 Combat#^40a
 - Targets (#): Either the caster, or a single selected Target.
 - AOE: The origin or center of the AOE.
 	- Sphere (#) Filled sphere with radius #.
-	- Surround (#) Hollow sphere with outer radius #. 
+	- Surround (#) Hollow sphere with outer radius #.
 	- Line (#*3) 1 x 1 x (#*3) line.
 	- Cone (#) Flat cone extending # paces.
 - Aura (#): A Sphere (#) that follows a living, willing target.
@@ -26,7 +24,7 @@ If a spell or contraption is instead an AOE, it is treated as a [[01 Combat#^40a
 - Persist (#): The effect lasts until the # of rounds have passed.
 	- (ie, Persist (1) means the effect lasts until the end of the current round.)
 	- At the start of a character's turn, they check whether they are still under the effects of the source (i.e., still within the AOE, or by losing a [[01 Combat#^0ee214|Contest]] against it again if targeted). If so, the effect applies to them for the remainder of their turn.
-	- The target's condition ends early if the source itself is removed or the target is otherwise freed from it (ie, putting out a fire, untangling their feet) before the check would occur.
+	- The target's condition ends early if the source itself is removed or the target is otherwise freed from it (ie, putting out a fire, untangling their feet) *before* the check would occur.
 ## Trigger
 - Trip (#): Before entering the # radius, the target rolls the Trigger’s Save (Always 10+Willpower vs. Willpower). If they fail, resolve the effect. If they succeed, they know that movement will cause something to happen, but not what, and can choose to rescind their movement.
 - Fuse (#): When set, this will wait a # of your turns, reducing by 1 at the end of your turn and activating when it is reduced to 0.
